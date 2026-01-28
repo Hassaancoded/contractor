@@ -1,0 +1,447 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<title>Projects - Contractor</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+	<link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css" />
+	<link href="http://fonts.googleapis.com/css?family=Dosis:400,500,600,700" rel="stylesheet" type="text/css" />
+	<link href="http://fonts.googleapis.com/css?family=Roboto+Slab:400,300,100,700" rel="stylesheet" type="text/css" />
+	<link type="image/png" href="assets/favicon.ico" rel="icon" />
+	<link rel="apple-touch-icon" href="assets/favicon.ico" />
+	<link rel="stylesheet" href="css/flickity.css" />
+	<link rel="stylesheet" href="css/bootstrap-grid.css" />
+	<link rel="stylesheet" href="css/style.css" />
+
+	<style>
+		.projects-section {
+			padding: 60px 0;
+			background: #f9f9f9;
+		}
+
+		.projects-section h2 {
+			text-align: center;
+			font-weight: 700;
+			font-size: 2.8em;
+			margin-bottom: 40px;
+			color: #333;
+		}
+
+		.projects-grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+			gap: 30px;
+			max-width: 1100px;
+			margin: 0 auto;
+			padding: 0 15px;
+		}
+
+		.project-card {
+			perspective: 1000px;
+		}
+
+		.project-inner {
+			position: relative;
+			width: 100%;
+			height: 300px;
+			text-align: center;
+			transition: transform 0.6s;
+			transform-style: preserve-3d;
+			cursor: pointer;
+			border-radius: 8px;
+			box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+			overflow: hidden;
+		}
+
+		.project-card:hover .project-inner {
+			transform: rotateY(180deg);
+		}
+
+		.project-front,
+		.project-back {
+			position: absolute;
+			width: 100%;
+			height: 100%;
+			backface-visibility: hidden;
+			border-radius: 8px;
+		}
+
+		.project-front {
+			background: white;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+		}
+
+		.project-front img {
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+			border-radius: 8px;
+		}
+
+		.project-back {
+			background: #fff;
+			color: #222;
+			transform: rotateY(180deg);
+			padding: 20px;
+			box-sizing: border-box;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+		}
+
+		.project-title {
+			font-size: 1.5em;
+			font-weight: 600;
+			margin-bottom: 12px;
+		}
+
+		.project-description {
+			font-size: 1em;
+			color: #555;
+			line-height: 1.5;
+		}
+	</style>
+</head>
+<body>
+	<!-- HEADER (original) -->
+	<input type="checkbox" id="nav-check" />
+	<ul class="navigation">
+		 <li class="nav-border-right"><a href="index.html" aria-label="Link to Home">Home</a></li>
+  <li class="nav-border-right"><a href="about.html" aria-label="Link to About Us">About Us</a></li>
+  <li class="nav-border-right"><a href="services.html" aria-label="Link to Services">Services</a></li>
+  <li class="nav-border-right"><a href="project.html" aria-label="Link to Project">Project</a></li>
+  <li class="nav-border-right"><a href="contactus.html" aria-label="Link to Contact Us">Contact Us</a></li>
+		<label for="nav-check"><i class="fa fa-times"></i></label>
+	</ul>
+	<nav>
+		<div class="nav2">
+			<div class="wrapper">
+				<div class="row clearfix">
+					<div class="logo col-sm-12 col-md-8 clearfix">
+						<div class="logo-img">
+							<a href="#"><img src="assets/logo.png" alt="Contractor logo" style="max-width: 150px; height: auto;" /></a>
+						</div>
+					</div>
+					<div class="hidden-nav hidden-md hidden-lg">
+						<label for="nav-check"><i class="fa fa-bars"></i></label>
+					</div>
+					<div class="nav-doodads text-right col-sm-4  visible-md visible-lg">
+						<div class="row">
+							<div class="col-sm-6">
+								<label for="searchInput" class="hiddenLabel">Search</label>
+								<input class="search-bar" placeholder="Search" type="search" id="searchInput" />
+								<i class="fa fa-search"></i>
+							</div>
+						</div>
+						<div class="col-sm-2">
+							<label for="nav-check"><i class="fa fa-bars"></i></label>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="nav3">
+			<div class="wrapper">
+				<div class="row clearfix nav3-row hidden-xs hidden-sm">
+					<div class="menu-container col-sm-9">
+						<ul>
+								 <li class="nav-border-right"><a href="index.html" aria-label="Link to Home">Home</a></li>
+  <li class="nav-border-right"><a href="about.html" aria-label="Link to About Us">About Us</a></li>
+  <li class="nav-border-right"><a href="services.html" aria-label="Link to Services">Services</a></li>
+  <li class="nav-border-right"><a href="project.html" aria-label="Link to Project">Project</a></li>
+  <li class="nav-border-right"><a href="contactus.html" aria-label="Link to Contact Us">Contact Us</a></li>
+						</ul>
+					</div>
+					<div class="social-buttons col-sm-3">
+					
+					</div>
+				</div>
+			</div>
+		</div>
+	</nav>
+
+	<!-- PROJECTS SECTION -->
+	<section class="projects-section">
+		<h2>مشاريعنا
+</h2>
+		<div class="projects-grid">
+			<div class="project-card">
+				<div class="project-inner">
+					<div class="project-front">
+						<img src="assets/project1.jpg" alt="Project 1" />
+					</div>
+					<div class="project-back">
+						<h3 class="project-title">Luxury Villa Construction</h3>
+						<p class="project-description">Complete construction of a modern luxury villa with premium materials and finishing.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="project-card">
+				<div class="project-inner">
+					<div class="project-front">
+						<img src="assets/project2.jpg" alt="Project 2" />
+					</div>
+					<div class="project-back">
+						<h3 class="project-title">Commercial Office Complex</h3>
+						<p class="project-description">Development of a multi-story office complex with energy-efficient design.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="project-card">
+				<div class="project-inner">
+					<div class="project-front">
+						<img src="assets/project3.jpg" alt="Project 3" />
+					</div>
+					<div class="project-back">
+						<h3 class="project-title">Residential Apartment Building</h3>
+						<p class="project-description">Construction of a modern apartment building with 50+ units and communal facilities.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="project-card">
+				<div class="project-inner">
+					<div class="project-front">
+						<img src="assets/project4.jpg" alt="Project 4" />
+					</div>
+					<div class="project-back">
+						<h3 class="project-title">Shopping Mall Renovation</h3>
+						<p class="project-description">Complete renovation of a shopping mall to enhance customer experience and safety.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="project-card">
+				<div class="project-inner">
+					<div class="project-front">
+						<img src="assets/project5.jpg" alt="Project 5" />
+					</div>
+					<div class="project-back">
+						<h3 class="project-title">Industrial Warehouse</h3>
+						<p class="project-description">Design and construction of a large-scale warehouse for manufacturing storage.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="project-card">
+				<div class="project-inner">
+					<div class="project-front">
+						<img src="assets/project6.jpg" alt="Project 6" />
+					</div>
+					<div class="project-back">
+						<h3 class="project-title">Public Park Development</h3>
+						<p class="project-description">Creation of a community park with landscaping, walking paths, and recreational areas.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="project-card">
+				<div class="project-inner">
+					<div class="project-front">
+						<img src="assets/project7.jpg" alt="Project 7" />
+					</div>
+					<div class="project-back">
+						<h3 class="project-title">City Bridge Construction</h3>
+						<p class="project-description">Engineering and construction of a modern city bridge with advanced safety features.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="project-card">
+				<div class="project-inner">
+					<div class="project-front">
+						<img src="assets/project8.jpg" alt="Project 8" />
+					</div>
+					<div class="project-back">
+						<h3 class="project-title">High-rise Condominium</h3>
+						<p class="project-description">Construction of a high-rise condominium with luxury amenities and scenic views.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="project-card">
+				<div class="project-inner">
+					<div class="project-front">
+						<img src="assets/project9.jpg" alt="Project 9" />
+					</div>
+					<div class="project-back">
+						<h3 class="project-title">Hospital Expansion</h3>
+						<p class="project-description">Expansion and modernization of a major hospital to increase capacity and services.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="project-card">
+				<div class="project-inner">
+					<div class="project-front">
+						<img src="assets/project10.jpg" alt="Project 10" />
+					</div>
+					<div class="project-back">
+						<h3 class="project-title">University Campus Renovation</h3>
+						<p class="project-description">Comprehensive renovation of university buildings and outdoor spaces.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="project-card">
+				<div class="project-inner">
+					<div class="project-front">
+						<img src="assets/project11.jpg" alt="Project 11" />
+					</div>
+					<div class="project-back">
+						<h3 class="project-title">Luxury Hotel Development</h3>
+						<p class="project-description">Development of a luxury hotel with modern facilities and elegant design.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="project-card">
+				<div class="project-inner">
+					<div class="project-front">
+						<img src="assets/livingroom4.jpg" alt="Project 12" />
+					</div>
+					<div class="project-back">
+						<h3 class="project-title">Airport Terminal Upgrade</h3>
+						<p class="project-description">Upgrade and expansion of an airport terminal for improved passenger flow.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- FOOTER (original) -->
+	<footer>
+		<div class="foot1">
+			<div class="wrapper">
+				<div class="row clearfix">
+					<div class="col-xs-12 col-sm-6">
+						<div class="row clearfix foot-contact">
+							<div class="col-xs-12 col-sm-6">
+								<h6>About Us</h6>
+								<p>
+									Welcome to Classic Decor, specializing in house renovations. Through integrity & professionalism,
+									we craft enduring value & relationship.
+								</p>
+							</div>
+							<div class="col-xs-12 col-sm-6">
+								<h6>Contact Us</h6>
+								<ul class="contact-menu">
+									<li class="row clearfix">
+										<div class="left contact-menu-sm">
+											<img src="assets/rectangle.png" alt="Building icon" class="img-responsive contact-img" />
+										</div>
+										<div class="right contact-menu-lg">
+										<div class="right contact-menu-lg">
+											<p>Street 07, near PISJ CCS</p>
+											<p>Al-Aziziyah,jeddah,Saudia Arabia</p>
+										</div>
+									</li>
+									<li class="row clearfix">
+										<div class="left contact-menu-sm">
+											<img src="assets/envelope.png" alt="Envelope icon" class="img-responsive contact-img">
+										</div>
+										<div class="right contact-menu-lg">
+											<p>touqeerasghar2030@gmail.com</p>
+											<p></p>
+										</div>
+									</li>
+									<li class="row clearfix">
+										<div class="left contact-menu-sm">
+											<img src="assets/phone.png" alt="Phone icon" class="img-responsive contact-img">
+										</div>
+										<div class="right contact-menu-lg">
+											<p>Mobile: +966 50 758 3801</p>
+										
+										</div>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="col-xs 12 col-sm-6">
+						<div class="row">
+							<h6 class="touch">Touch with us</h6>
+						</div>
+						<form action="https://formspree.io/f/abcdwxyz" method="POST">
+  <div class="row clearfix">
+
+    <div class="col-xs-12 col-sm-6">
+      <label for="nameInputFooter" class="hiddenLabel">Your Name</label>
+      <input
+        class="name-input"
+        type="text"
+        name="name"
+        placeholder="Your name"
+        required
+        id="nameInputFooter"
+      />
+
+      <label for="emailInputFooter" class="hiddenLabel">Your Email</label>
+      <input
+        class="email-input"
+        type="email"
+        name="email"
+        placeholder="Your Email"
+        required
+        id="emailInputFooter"
+      />
+    </div>
+
+    <div class="col-xs-12 col-sm-6">
+      <label for="messageInputFooter" class="hiddenLabel">Your Message</label>
+      <textarea
+        class="message-input right"
+        name="message"
+        rows="5"
+        placeholder="Your message"
+        required
+        id="messageInputFooter"
+      ></textarea>
+
+      <button type="submit" class="button-input right">
+        Send message
+      </button>
+    </div>
+
+  </div>
+</form>
+
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="foot2">
+			<div class="wrapper">
+				<div class="row clearfix">
+					<div class="col-xs-12 col-sm-6">
+						<div class="copyright-info">
+							<p>&copy; Copyright 2026 - Classic Decor by Hassaan. All rights reserved.</p>
+						</div>
+					</div>
+					<div class="col-xs-12 col-sm-6 right">
+						<nav class="bottom-menu">
+							<ul>
+					 <li class="nav-border-right"><a href="index.html" aria-label="Link to Home">Home</a></li>
+  <li class="nav-border-right"><a href="about.html" aria-label="Link to About Us">About Us</a></li>
+  <li class="nav-border-right"><a href="services.html" aria-label="Link to Services">Services</a></li>
+  <li class="nav-border-right"><a href="project.html" aria-label="Link to Project">Project</a></li>
+  <li class="nav-border-right"><a href="contactus.html" aria-label="Link to Contact Us">Contact Us</a></li>
+							</ul>
+						</nav>
+					</div>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+	<script src="js/flickity.pkgd.min.js"></script>
+	<script src="js/scripts.js"></script>
+</body>
+</html>

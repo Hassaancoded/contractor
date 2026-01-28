@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact Us - Contractor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  
+  <link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css" />
+  <link href="http://fonts.googleapis.com/css?family=Dosis:400,500,600,700" rel="stylesheet" type="text/css" />
+  <link href="http://fonts.googleapis.com/css?family=Roboto+Slab:400,300,100,700" rel="stylesheet" type="text/css" />
+  <link type="image/png" href="assets/favicon.ico" rel="icon" />
+  <link rel="apple-touch-icon" href="assets/favicon.ico" />
+  <link rel="stylesheet" href="css/bootstrap-grid.css" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <style>
+    .contact-section {
+      padding: 60px 15px;
+      max-width: 1100px;
+      margin: 0 auto;
+      background: #f9f9f9;
+      border-radius: 8px;
+    }
+    .contact-section h2 {
+      text-align: center;
+      font-weight: 700;
+      font-size: 2.8em;
+      margin-bottom: 40px;
+      color: #333;
+    }
+    .contact-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: center;
+    }
+    .contact-info, .contact-form {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgb(0 0 0 / 0.1);
+      padding: 30px;
+      flex: 1 1 400px;
+      min-width: 320px;
+    }
+    .contact-info h3,
+    .contact-form h3 {
+      margin-bottom: 20px;
+      color: #222;
+      font-weight: 600;
+    }
+    .contact-info p {
+      font-size: 1em;
+      color: #555;
+      line-height: 1.5;
+      margin-bottom: 15px;
+    }
+    .contact-info ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .contact-info li {
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      color: #555;
+    }
+    .contact-info li i {
+      font-size: 20px;
+      margin-right: 12px;
+      color: #007bff;
+      min-width: 24px;
+      text-align: center;
+    }
+    form label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: #333;
+    }
+    form input[type="text"],
+    form input[type="email"],
+    form textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      margin-bottom: 20px;
+      font-size: 1em;
+      resize: vertical;
+      font-family: inherit;
+    }
+    form textarea {
+      min-height: 120px;
+    }
+    form input[type="submit"] {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: 1em;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      font-weight: 600;
+      font-family: inherit;
+    }
+    form input[type="submit"]:hover {
+      background-color: #0056b3;
+    }
+    @media (max-width: 768px) {
+      .contact-container {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER (original) -->
+  <input type="checkbox" id="nav-check" />
+  <ul class="navigation">
+	 <li class="nav-border-right"><a href="index.html" aria-label="Link to Home">Home</a></li>
+  <li class="nav-border-right"><a href="about.html" aria-label="Link to About Us">About Us</a></li>
+  <li class="nav-border-right"><a href="services.html" aria-label="Link to Services">Services</a></li>
+  <li class="nav-border-right"><a href="project.html" aria-label="Link to Project">Project</a></li>
+  <li class="nav-border-right"><a href="contactus.html" aria-label="Link to Contact Us">Contact Us</a></li>
+    <label for="nav-check"><i class="fa fa-times"></i></label>
+  </ul>
+  <nav>
+    <div class="nav2">
+      <div class="wrapper">
+        <div class="row clearfix">
+          <div class="logo col-sm-12 col-md-8 clearfix">
+            <div class="logo-img">
+              <a href="#"><img src="assets/logo.png" alt="Contractor logo" style="max-width: 150px; height: auto;" /></a>
+            </div>
+          </div>
+          <div class="hidden-nav hidden-md hidden-lg">
+            <label for="nav-check"><i class="fa fa-bars"></i></label>
+          </div>
+          <div class="nav-doodads text-right col-sm-4 visible-md visible-lg">
+            <div class="row">
+              <div class="col-sm-6">
+                <label for="searchInput" class="hiddenLabel">Search</label>
+                <input class="search-bar" placeholder="Search" type="search" id="searchInput" />
+                <i class="fa fa-search"></i>
+              </div>
+            </div>
+            <div class="col-sm-2">
+              <label for="nav-check"><i class="fa fa-bars"></i></label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="nav3">
+      <div class="wrapper">
+        <div class="row clearfix nav3-row hidden-xs hidden-sm">
+          <div class="menu-container col-sm-9">
+            <ul>
+	 <li class="nav-border-right"><a href="index.html" aria-label="Link to Home">Home</a></li>
+  <li class="nav-border-right"><a href="about.html" aria-label="Link to About Us">About Us</a></li>
+  <li class="nav-border-right"><a href="services.html" aria-label="Link to Services">Services</a></li>
+  <li class="nav-border-right"><a href="project.html" aria-label="Link to Project">Project</a></li>
+  <li class="nav-border-right"><a href="contactus.html" aria-label="Link to Contact Us">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="social-buttons col-sm-3">
+         
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section">
+    <h2>اتصل بنا
+</h2>
+    <div class="contact-container">
+      <div class="contact-info">
+        <h3>بيانات الاتصال بنا
+</h3>
+        <p>لا تتردد في التواصل معنا لأي استفسارات أو مناقشات حول المشاريع.
+</p>
+        <ul>
+          <li><i class="fa fa-map-marker"></i>Street 07, near PISJ CCS,Al-aziziyah,Jeddah,Saudia Arabia</li>
+          <li><i class="fa fa-envelope"></i>touqeerasghar2030@gmail.com</li>
+          <li><i class="fa fa-phone"></i>Mobile: +966 50 758 3801</li>
+    
+        </ul>
+      </div>
+      <div class="contact-form">
+        <h3>Send Us a Message</h3>
+       <form action="https://formspree.io/f/xwvbeagl" method="POST">
+  <div class="row clearfix">
+    
+    <div class="col-xs-12 col-sm-6">
+      <label for="nameInput" class="hiddenLabel">Your Name</label>
+      <input 
+        class="name-input"
+        type="text"
+        name="name"
+        placeholder="Your Name"
+        required
+        id="nameInput"
+      />
+
+      <label for="emailInput" class="hiddenLabel">Your Email</label>
+      <input 
+        class="email-input"
+        type="email"
+        name="email"
+        placeholder="Your Email"
+        required
+        id="emailInput"
+      />
+    </div>
+
+    <div class="col-xs-12 col-sm-6">
+      <label for="messageInput" class="hiddenLabel">Your Message</label>
+      <textarea
+        class="message-input right"
+        name="message"
+        rows="5"
+        placeholder="Your Message"
+        required
+        id="messageInput"
+      ></textarea>
+
+      <button type="submit" class="button-input right">
+        Send Message
+      </button>
+    </div>
+
+  </div>
+</form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER (original) -->
+  <footer>
+    <div class="foot1">
+      <div class="wrapper">
+        <div class="row clearfix">
+          <div class="col-xs-12 col-sm-6">
+            <div class="row clearfix foot-contact">
+              <div class="col-xs-12 col-sm-6">
+                <h6>About Us</h6>
+                <p>
+                  Welcome to Classic Decor, specializing in house renovations. Through integrity & professionalism,
+                  we craft enduring value & relationship.
+                </p>
+              </div>
+              <div class="col-xs-12 col-sm-6">
+                <h6>Contact Us</h6>
+                <ul class="contact-menu">
+                  <li class="row clearfix">
+                    <div class="left contact-menu-sm">
+                      <img src="assets/rectangle.png" alt="Building icon" class="img-responsive contact-img" />
+                    </div>
+  	<div class="right contact-menu-lg">
+											<p>Street 07, near PISJ CCS</p>
+											<p>Al-Aziziyah,jeddah,Saudia Arabia</p>
+										</div>
+									</li>
+									<li class="row clearfix">
+										<div class="left contact-menu-sm">
+											<img src="assets/envelope.png" alt="Envelope icon" class="img-responsive contact-img">
+										</div>
+										<div class="right contact-menu-lg">
+											<p>touqeerasghar2030@gmail.com</p>
+											<p></p>
+										</div>
+									</li>
+									<li class="row clearfix">
+										<div class="left contact-menu-sm">
+											<img src="assets/phone.png" alt="Phone icon" class="img-responsive contact-img">
+										</div>
+										<div class="right contact-menu-lg">
+											<p>Mobile: +966 50 758 3801</p>
+										
+										</div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="col-xs 12 col-sm-6">
+            <div class="row">
+              <h6 class="touch">Touch with us</h6>
+            </div>
+            <form action="https://formspree.io/f/abcdwxyz" method="POST">
+  <div class="row clearfix">
+
+    <div class="col-xs-12 col-sm-6">
+      <label for="nameInputFooter" class="hiddenLabel">Your Name</label>
+      <input
+        class="name-input"
+        type="text"
+        name="name"
+        placeholder="Your name"
+        required
+        id="nameInputFooter"
+      />
+
+      <label for="emailInputFooter" class="hiddenLabel">Your Email</label>
+      <input
+        class="email-input"
+        type="email"
+        name="email"
+        placeholder="Your Email"
+        required
+        id="emailInputFooter"
+      />
+    </div>
+
+    <div class="col-xs-12 col-sm-6">
+      <label for="messageInputFooter" class="hiddenLabel">Your Message</label>
+      <textarea
+        class="message-input right"
+        name="message"
+        rows="5"
+        placeholder="Your message"
+        required
+        id="messageInputFooter"
+      ></textarea>
+
+      <button type="submit" class="button-input right">
+        Send message
+      </button>
+    </div>
+
+  </div>
+</form>
+
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="foot2">
+      <div class="wrapper">
+        <div class="row clearfix">
+          <div class="col-xs-12 col-sm-6">
+            <div class="copyright-info">
+              <p>&copy; Copyright 2026 - Classic Decor by Hassaan. All rights reserved.</p>
+            </div>
+          </div>
+          <div class="col-xs-12 col-sm-6 right">
+            <nav class="bottom-menu">
+              <ul>
+  	 <li class="nav-border-right"><a href="index.html" aria-label="Link to Home">Home</a></li>
+  <li class="nav-border-right"><a href="about.html" aria-label="Link to About Us">About Us</a></li>
+  <li class="nav-border-right"><a href="services.html" aria-label="Link to Services">Services</a></li>
+  <li class="nav-border-right"><a href="project.html" aria-label="Link to Project">Project</a></li>
+  <li class="nav-border-right"><a href="contactus.html" aria-label="Link to Contact Us">Contact Us</a></li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+  <script src="js/flickity.pkgd.min.js"></script>
+  <script src="js/scripts.js"></script>
+</body>
+</html>

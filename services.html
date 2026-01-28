@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<title>Services - Contractor</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+	<link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css" />
+	<link href="http://fonts.googleapis.com/css?family=Dosis:400,500,600,700" rel="stylesheet" type="text/css" />
+	<link href="http://fonts.googleapis.com/css?family=Roboto+Slab:400,300,100,700" rel="stylesheet" type="text/css" />
+	<link type="image/png" href="assets/favicon.ico" rel="icon" />
+	<link rel="apple-touch-icon" href="assets/favicon.ico" />
+	<link rel="stylesheet" href="css/flickity.css" />
+	<link rel="stylesheet" href="css/bootstrap-grid.css" />
+	<link rel="stylesheet" href="css/style.css" />
+
+	<style>
+		.services-section {
+			padding: 60px 0;
+			background: #f9f9f9;
+		}
+
+		.services-section h2 {
+			text-align: center;
+			font-weight: 700;
+			font-size: 2.8em;
+			margin-bottom: 40px;
+			color: #333;
+		}
+
+		.services-grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+			gap: 30px;
+			max-width: 1100px;
+			margin: 0 auto;
+			padding: 0 15px;
+		}
+
+		.service-card {
+			background: white;
+			padding: 25px 20px;
+			border-radius: 8px;
+			box-shadow: 0 4px 10px rgb(0 0 0 / 0.1);
+			text-align: center;
+			transition: transform 0.3s ease, box-shadow 0.3s ease;
+		}
+
+		.service-card:hover {
+			transform: translateY(-8px);
+			box-shadow: 0 8px 20px rgb(0 0 0 / 0.15);
+		}
+
+		.service-icon {
+			font-size: 48px;
+			color: #007BFF;
+			margin-bottom: 20px;
+		}
+
+		.service-title {
+			font-weight: 600;
+			font-size: 1.4em;
+			margin-bottom: 15px;
+			color: #222;
+		}
+
+		.service-description {
+			font-size: 1em;
+			color: #555;
+			line-height: 1.5;
+		}
+	</style>
+</head>
+<body>
+	<!-- HEADER (same as your original) -->
+	<input type="checkbox" id="nav-check" />
+	<ul class="navigation">
+	 <li class="nav-border-right"><a href="index.html" aria-label="Link to Home">Home</a></li>
+  <li class="nav-border-right"><a href="about.html" aria-label="Link to About Us">About Us</a></li>
+  <li class="nav-border-right"><a href="services.html" aria-label="Link to Services">Services</a></li>
+  <li class="nav-border-right"><a href="project.html" aria-label="Link to Project">Project</a></li>
+  <li class="nav-border-right"><a href="contactus.html" aria-label="Link to Contact Us">Contact Us</a></li>
+		<label for="nav-check"><i class="fa fa-times"></i></label>
+	</ul>
+	<nav>
+		<div class="nav2">
+			<div class="wrapper">
+				<div class="row clearfix">
+					<div class="logo col-sm-12 col-md-8 clearfix">
+						<div class="logo-img">
+							<a href="#"><img src="assets/logo.png" alt="Contractor logo" style="max-width: 150px; height: auto;" /></a>
+						</div>
+					</div>
+					<div class="hidden-nav hidden-md hidden-lg">
+						<label for="nav-check"><i class="fa fa-bars"></i></label>
+					</div>
+					<div class="nav-doodads text-right col-sm-4  visible-md visible-lg">
+						<div class="row">
+							<div class="col-sm-6">
+								<label for="searchInput" class="hiddenLabel">Search</label>
+								<input class="search-bar" placeholder="Search" type="search" id="searchInput" />
+								<i class="fa fa-search"></i>
+							</div>
+						</div>
+						<div class="col-sm-2">
+							<label for="nav-check"><i class="fa fa-bars"></i></label>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="nav3">
+			<div class="wrapper">
+				<div class="row clearfix nav3-row hidden-xs hidden-sm">
+					<div class="menu-container col-sm-9">
+						<ul>
+						 <li class="nav-border-right"><a href="index.html" aria-label="Link to Home">Home</a></li>
+  <li class="nav-border-right"><a href="about.html" aria-label="Link to About Us">About Us</a></li>
+  <li class="nav-border-right"><a href="services.html" aria-label="Link to Services">Services</a></li>
+  <li class="nav-border-right"><a href="project.html" aria-label="Link to Project">Project</a></li>
+  <li class="nav-border-right"><a href="contactus.html" aria-label="Link to Contact Us">Contact Us</a></li>
+						</ul>
+					</div>
+					<div class="social-buttons col-sm-3">
+					
+					</div>
+				</div>
+			</div>
+		</div>
+	</nav>
+
+	<!-- SERVICES SECTION -->
+	<section class="services-section">
+		<h2>خدماتنا
+</h2>
+		<div class="services-grid">
+			<div class="service-card">
+				<i class="fa fa-building service-icon" aria-hidden="true"></i>
+				<h3 class="service-title">بناء المباني</h3>
+				<p class="service-description">خدمات بناء شاملة تشمل البناء السكني والتجاري.
+</p>
+			</div>
+			<div class="service-card">
+				<i class="fa fa-paint-brush service-icon" aria-hidden="true"></i>
+				<h3 class="service-title">الدهان والديكور
+</h3>
+				<p class="service-description">خدمات دهان وديكور عالية الجودة للداخل والخارج.</p>
+			</div>
+			<div class="service-card">
+				<i class="fa fa-wrench service-icon" aria-hidden="true"></i>
+				<h3 class="service-title">خدمات السباكة</h3>
+				<p class="service-description">تركيب وإصلاح وصيانة السباكة بخبرة لجميع أنواع المباني.</p>
+			</div>
+			<div class="service-card">
+				<i class="fa fa-lightbulb-o service-icon" aria-hidden="true"></i>
+				<h3 class="service-title">الأعمال الكهربائية</h3>
+				<p class="service-description">تركيبات كهربائية وترقيات وإصلاحات آمنة وموثوقة.</p>
+			</div>
+			<div class="service-card">
+				<i class="fa fa-tile service-icon" aria-hidden="true"></i>
+				<h3 class="service-title">تركيب البلاط</h3>
+				<p class="service-description">تركيب البلاط والتشطيب الاحترافي للأرضيات والجدران والحمامات.
+</p>
+			</div>
+			<div class="service-card">
+				<i class="fa fa-cogs service-icon" aria-hidden="true"></i>
+				<h3 class="service-title">الخدمات الميكانيكية</h3>
+				<p class="service-description">تركيب وصيانة أنظمة التدفئة والتهوية وتكييف الهواء (HVAC)، والمصاعد، وغيرها من الأنظمة الميكانيكية.
+</p>
+			</div>
+			<div class="service-card">
+				<i class="fa fa-pagelines service-icon" aria-hidden="true"></i>
+				<h3 class="service-title">تنسيق الحدائق</h3>
+				<p class="service-description">تصميم وصيانة الحدائق، والمساحات الخضراء، والأماكن الخارجية.
+</p>
+			</div>
+			<div class="service-card">
+				<i class="fa fa-truck service-icon" aria-hidden="true"></i>
+				<h3 class="service-title">اللوجستيات والنقل
+</h3>
+				<p class="service-description">حلول نقل ولوجستيات فعالة لمواد ومعدات البناء.
+</p>
+			</div>
+			<div class="service-card">
+				<i class="fa fa-lock service-icon" aria-hidden="true"></i>
+				<h3 class="service-title">أنظمة الأمن
+</h3>
+				<p class="service-description">تركيب وصيانة أنظمة المراقبة بالفيديو (CCTV)، والإنذارات، وأنظمة التحكم في الدخول.
+</p>
+			</div>
+		</div>
+	</section>
+
+	<!-- FOOTER (same as your original) -->
+	<footer>
+		<div class="foot1">
+			<div class="wrapper">
+				<div class="row clearfix">
+					<div class="col-xs-12 col-sm-6">
+						<div class="row clearfix foot-contact">
+							<div class="col-xs-12 col-sm-6">
+								<h6>About Us</h6>
+								<p>
+									Welcome to Classic Decor, specializing in house renovations. Through integrity & professionalism,
+									we craft enduring value & relationship.
+								</p>
+							</div>
+							<div class="col-xs-12 col-sm-6">
+								<h6>Contact Us</h6>
+								<ul class="contact-menu">
+									<li class="row clearfix">
+										<div class="left contact-menu-sm">
+											<img src="assets/rectangle.png" alt="Building icon" class="img-responsive contact-img" />
+										</div>
+											<div class="right contact-menu-lg">
+											<p>Street 07, near PISJ CCS</p>
+											<p>Al-Aziziyah,jeddah,Saudia Arabia</p>
+										</div>
+									</li>
+									<li class="row clearfix">
+										<div class="left contact-menu-sm">
+											<img src="assets/envelope.png" alt="Envelope icon" class="img-responsive contact-img">
+										</div>
+										<div class="right contact-menu-lg">
+											<p>touqeerasghar2030@gmail.com</p>
+											<p></p>
+										</div>
+									</li>
+									<li class="row clearfix">
+										<div class="left contact-menu-sm">
+											<img src="assets/phone.png" alt="Phone icon" class="img-responsive contact-img">
+										</div>
+										<div class="right contact-menu-lg">
+											<p>Mobile: +966 50 758 3801</p>
+										
+										</div>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="col-xs 12 col-sm-6">
+						<div class="row">
+							<h6 class="touch">Touch with us</h6>
+						</div>
+<form action="https://formspree.io/f/abcdwxyz" method="POST">
+  <div class="row clearfix">
+
+    <div class="col-xs-12 col-sm-6">
+      <label for="nameInputFooter" class="hiddenLabel">Your Name</label>
+      <input
+        class="name-input"
+        type="text"
+        name="name"
+        placeholder="Your name"
+        required
+        id="nameInputFooter"
+      />
+
+      <label for="emailInputFooter" class="hiddenLabel">Your Email</label>
+      <input
+        class="email-input"
+        type="email"
+        name="email"
+        placeholder="Your Email"
+        required
+        id="emailInputFooter"
+      />
+    </div>
+
+    <div class="col-xs-12 col-sm-6">
+      <label for="messageInputFooter" class="hiddenLabel">Your Message</label>
+      <textarea
+        class="message-input right"
+        name="message"
+        rows="5"
+        placeholder="Your message"
+        required
+        id="messageInputFooter"
+      ></textarea>
+
+      <button type="submit" class="button-input right">
+        Send message
+      </button>
+    </div>
+
+  </div>
+</form>
+
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="foot2">
+			<div class="wrapper">
+				<div class="row clearfix">
+					<div class="col-xs-12 col-sm-6">
+						<div class="copyright-info">
+							<p>&copy; Copyright 2026 - Classis Decor by Hassaan. All rights reserved.</p>
+						</div>
+					</div>
+					<div class="col-xs-12 col-sm-6 right">
+						<nav class="bottom-menu">
+							<ul>
+								 <li class="nav-border-right"><a href="index.html" aria-label="Link to Home">Home</a></li>
+  <li class="nav-border-right"><a href="about.html" aria-label="Link to About Us">About Us</a></li>
+  <li class="nav-border-right"><a href="services.html" aria-label="Link to Services">Services</a></li>
+  <li class="nav-border-right"><a href="project.html" aria-label="Link to Project">Project</a></li>
+  <li class="nav-border-right"><a href="contactus.html" aria-label="Link to Contact Us">Contact Us</a></li>
+							</ul>
+						</nav>
+					</div>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+	<script src="js/flickity.pkgd.min.js"></script>
+	<script src="js/scripts.js"></script>
+</body>
+</html>
